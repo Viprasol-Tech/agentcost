@@ -33,16 +33,16 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "pydantic>=2.13.4",
-    "typer>=0.26.7",
+    "pydantic>=2.14.4",
+    "typer>=0.29.3",
     "rich>=15.0.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "ruff>=0.15.16,<0.16",
-    "mypy>=2.1.0",
-    "pytest>=9.0.3",
+    "ruff>=0.17.6,<0.18",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
 ]
 
 [project.urls]
